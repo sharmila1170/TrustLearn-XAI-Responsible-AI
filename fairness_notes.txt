@@ -1,0 +1,7 @@
+Responsible AI checklist:
+1. Fairness: audit group-level prediction and error-rate differences.
+2. Accountability: keep a record of model version, data version and threshold.
+3. Transparency: show model type, input features and explanations.
+4. Privacy: use synthetic/de-identified data and minimize collection.
+5. Human oversight: never treat the model as the final decision maker.
+6. Limitations: fairness metrics are diagnostic signals, not universal ethical/legal guarantees.
